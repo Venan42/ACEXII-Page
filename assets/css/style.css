@@ -845,3 +845,15 @@ table caption {
         grid-column: auto;
     }
 }
+
+/* Repositórios — cards um embaixo do outro, título numa linha só */
+#repositorios .grid:not(.grid-stack) {
+    grid-template-columns: 1fr;
+}
+
+@media (max-width: 30rem) {
+    #repositorios .grid:not(.grid-stack) .game-card h3 {
+        font-size: 2.2rem;
+        padding-left: 4rem;
+    }
+}
