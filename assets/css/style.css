@@ -263,13 +263,17 @@ p {
     grid-template-columns: 1fr;
 }
 
-#acex1-pdfs .game-card {
+#acex1-pdfs .game-card,
+#acex3-documentos .game-card {
     min-width: 0;
 }
 
 #acex1-pdfs .game-card h3,
 #acex1-pdfs .game-card p,
-#acex1-pdfs .pdf-link {
+#acex1-pdfs .pdf-link,
+#acex3-documentos .game-card h3,
+#acex3-documentos .game-card p,
+#acex3-documentos .pdf-link {
     overflow-wrap: anywhere;
 }
 
@@ -651,15 +655,18 @@ table caption {
         padding-right: 2rem;
     }
 
-    #acex1-pdfs .game-card {
+    #acex1-pdfs .game-card,
+    #acex3-documentos .game-card {
         padding: 2rem;
     }
 
-    #acex1-pdfs .game-card h3 {
+    #acex1-pdfs .game-card h3,
+    #acex3-documentos .game-card h3 {
         padding-left: 4rem;
     }
 
-    #acex1-pdfs .pdf-link {
+    #acex1-pdfs .pdf-link,
+    #acex3-documentos .pdf-link {
         font-size: 2rem;
     }
 
