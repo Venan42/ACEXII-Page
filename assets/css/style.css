@@ -816,6 +816,26 @@ table caption {
     opacity: 0.75;
 }
 
+/* Mascote (coruja IFBA/BSI) */
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.brand-mascote {
+    width: 4.4rem;
+    height: 4.4rem;
+    image-rendering: auto;
+}
+
+.footer-mascote {
+    display: block;
+    width: 12rem;
+    height: auto;
+    margin: 0 auto 1.5rem;
+}
+
 @media (max-width: 60rem) {
     .acex3-gallery {
         grid-template-columns: 1fr;
