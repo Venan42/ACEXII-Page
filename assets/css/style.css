@@ -263,13 +263,17 @@ p {
     grid-template-columns: 1fr;
 }
 
-#acex1-pdfs .game-card {
+#acex1-pdfs .game-card,
+#acex3-documentos .game-card {
     min-width: 0;
 }
 
 #acex1-pdfs .game-card h3,
 #acex1-pdfs .game-card p,
-#acex1-pdfs .pdf-link {
+#acex1-pdfs .pdf-link,
+#acex3-documentos .game-card h3,
+#acex3-documentos .game-card p,
+#acex3-documentos .pdf-link {
     overflow-wrap: anywhere;
 }
 
@@ -651,15 +655,18 @@ table caption {
         padding-right: 2rem;
     }
 
-    #acex1-pdfs .game-card {
+    #acex1-pdfs .game-card,
+    #acex3-documentos .game-card {
         padding: 2rem;
     }
 
-    #acex1-pdfs .game-card h3 {
+    #acex1-pdfs .game-card h3,
+    #acex3-documentos .game-card h3 {
         padding-left: 4rem;
     }
 
-    #acex1-pdfs .pdf-link {
+    #acex1-pdfs .pdf-link,
+    #acex3-documentos .pdf-link {
         font-size: 2rem;
     }
 
@@ -761,4 +768,92 @@ table caption {
 
 .section:last-of-type {
     border-bottom: none;
+}
+/* ACEX III — galeria com legendas */
+.acex3-gallery {
+    grid-template-columns: repeat(auto-fill, minmax(26rem, 1fr));
+    grid-auto-flow: dense;
+    gap: calc(var(--gap) / 1.5);
+}
+
+.gallery-item {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 0;
+}
+
+.acex3-gallery .gallery-img {
+    aspect-ratio: 3 / 4;
+}
+
+.acex3-gallery .gallery-item--wide {
+    grid-column: span 2;
+}
+
+.acex3-gallery .gallery-item--wide .gallery-img {
+    aspect-ratio: 16 / 9;
+}
+
+.acex3-gallery .gallery-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item figcaption {
+    font-size: 1.6rem;
+    line-height: 1.4;
+    color: var(--light-color);
+    opacity: 0.9;
+}
+
+/* ACEX III — relatos */
+.relato-meta {
+    font-family: 'VT323', monospace;
+    font-size: 1.8rem;
+    opacity: 0.75;
+}
+
+/* Mascote (coruja IFBA/BSI) */
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.brand-mascote {
+    width: 4.4rem;
+    height: 4.4rem;
+    image-rendering: auto;
+}
+
+.footer-mascote {
+    display: block;
+    width: 12rem;
+    height: auto;
+    margin: 0 auto 1.5rem;
+}
+
+@media (max-width: 60rem) {
+    .acex3-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .acex3-gallery .gallery-item--wide {
+        grid-column: auto;
+    }
+}
+
+/* Repositórios — cards um embaixo do outro, título numa linha só */
+#repositorios .grid:not(.grid-stack) {
+    grid-template-columns: 1fr;
+}
+
+@media (max-width: 30rem) {
+    #repositorios .grid:not(.grid-stack) .game-card h3 {
+        font-size: 2.2rem;
+        padding-left: 4rem;
+    }
 }

@@ -26,10 +26,18 @@
       role="button"
     />
     <label class="close-menu-label" for="close-menu" title="close-menu"></label>
-  <aside class="menu">
+    <aside class="menu">
       <div class="main-content menu-content">
         <h1 onclick="getElementById('close-menu').checked = false">
-          <a href="#home">Guardião da Mata</a>
+          <a href="#home" class="brand"
+            ><img
+              class="brand-mascote"
+              src="assets/img/acex-III/identidade_visual_coruja/coruja_icone/coruja-icone_rosto-88x88.png"
+              alt=""
+              width="44"
+              height="44"
+            />Guardião da Mata</a
+          >
         </h1>
         <nav>
           <ul
@@ -52,9 +60,8 @@
                 <summary>ACEX III</summary>
                 <ul class="submenu">
                   <li><a href="#acex3-documentos">Documentos</a></li>
-                  <li><a href="#acex3-materiais">Materiais Didáticos</a></li>
-                  <li><a href="#acex3-videos">Videoaula</a></li>
                   <li><a href="#acex3-fotos">Fotos</a></li>
+                  <li><a href="#acex3-relatos">Relatos</a></li>
                 </ul>
               </details>
             </li>
@@ -111,9 +118,8 @@
           <p>
             Nas próximas seções deste site, você poderá acessar os slides de
             apresentação do projeto, a documentação técnica completa do código,
-            o relatório final da ACEX I, os repositórios no GitHub, os
-            materiais didáticos e uma galeria com fotos das atividades
-            realizadas.
+            o relatório final da ACEX I, os repositórios no GitHub, os materiais
+            didáticos e uma galeria com fotos das atividades realizadas.
           </p>
         </div>
         <div class="intro-img">
@@ -236,60 +242,107 @@
         </p>
         <div class="grid gallery-grid">
           <!-- Foto 1 -->
-          <div class="gallery-img">
-            <img
-              src="assets/img/acex-I/acex-I-imagem-7.jpeg"
-              alt="Foto 1 — ACEX I"
-            />
-          </div>
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-I/acex-I-imagem-7.jpeg"
+                alt="Selfie da turma com a equipe da ACEX I ao fim do curso."
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Selfie da turma com a equipe da ACEX I ao fim do curso.
+            </figcaption>
+          </figure>
 
           <!-- Foto 2 -->
-          <div class="gallery-img">
-            <img
-              src="assets/img/acex-I/acex-I-imagem-4.jpeg"
-              alt="Foto 2 — ACEX I"
-            />
-          </div>
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-I/acex-I-imagem-4.jpeg"
+                alt="Equipe e estudantes diante do slide de abertura do curso introdutório da ACEX I — 2025.2."
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Equipe e estudantes diante do slide de abertura do curso
+              introdutório da ACEX I — 2025.2.
+            </figcaption>
+          </figure>
 
           <!-- Foto 3 -->
-          <div class="gallery-img">
-            <img
-              src="assets/img/acex-I/acex-I-imagem-5.jpeg"
-              alt="Foto 3 — ACEX I"
-            />
-          </div>
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-I/acex-I-imagem-5.jpeg"
+                alt="Início da aula no laboratório: ministrantes apresentam o curso enquanto os estudantes acompanham dos computadores."
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Início da aula no laboratório: ministrantes apresentam o curso
+              enquanto os estudantes acompanham dos computadores.
+            </figcaption>
+          </figure>
 
           <!-- Foto 4 -->
-          <div class="gallery-img">
-            <img
-              src="assets/img/acex-I/acex-I-imagem-6.jpeg"
-              alt="Foto 4 — ACEX I"
-            />
-          </div>
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-I/acex-I-imagem-6.jpeg"
+                alt="Ministrantes conduzem a aula com o conteúdo projetado no quadro."
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Ministrantes conduzem a aula com o conteúdo projetado no quadro.
+            </figcaption>
+          </figure>
 
           <!-- Foto 5 -->
-          <div class="gallery-img">
-            <img
-              src="assets/img/acex-I/acex-I-imagem-3.png"
-              alt="Foto 5 — ACEX I"
-            />
-          </div>
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-I/acex-I-imagem-3.png"
+                alt="Estudantes programando nos computadores do laboratório durante a atividade prática."
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Estudantes programando nos computadores do laboratório durante a
+              atividade prática.
+            </figcaption>
+          </figure>
 
           <!-- Foto 6 -->
-          <div class="gallery-img">
-            <img
-              src="assets/img/acex-I/acex-I-imagem-2.png"
-              alt="Foto 6 — ACEX I"
-            />
-          </div>
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-I/acex-I-imagem-2.png"
+                alt="Ministrante acompanha um estudante durante a prática de programação."
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Ministrante acompanha um estudante durante a prática de
+              programação.
+            </figcaption>
+          </figure>
 
           <!-- Foto 7 -->
-          <div class="gallery-img">
-            <img
-              src="assets/img/acex-I/acex-I-imagem-1.png"
-              alt="Foto 7 — ACEX I"
-            />
-          </div>
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-I/acex-I-imagem-1.png"
+                alt="Ministrantes orientam estudantes enquanto escrevem o código do jogo."
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Ministrantes orientam estudantes enquanto escrevem o código do
+              jogo.
+            </figcaption>
+          </figure>
 
           <!-- Adicione mais blocos <div class="gallery-img"> aqui conforme necessário -->
         </div>
@@ -346,125 +399,81 @@
     <!-- SEÇÃO 4B — ACEX III: DOCUMENTOS -->
     <section id="acex3-documentos" class="grid-one section main-bg">
       <div class="main-content grid-one-content">
-        <h2>ACEX III — Documentos</h2>
+        <h2 class="gird-main-heading">ACEX III — Documentos</h2>
         <p class="grid-description">
-          Documentos e materiais de referência da ACEX III.
+          Documentos e materiais didáticos produzidos durante a ACEX III
         </p>
         <div class="grid grid-stack">
           <article class="game-card">
-            <h3>Documento 1</h3>
+            <h3>Slides do Curso Introdutório da ACEX III</h3>
             <p>
-              Adicione aqui o primeiro documento oficial da ACEX III para
-              publicação na página.
+              Slides do Curso Introdutório de Desenvolvimento de Jogos com a
+              Linguagem de Programação Python (ACEX 3 — 2026.2), apresentados no
+              laboratório do IFBA em novembro de 2026. O material percorre as 6
+              fases do jogo de plataforma 2D, da gravidade e das plataformas aos
+              inimigos, novos movimentos, câmera e sprites, com os controles e o
+              código de cada fase.
             </p>
-            <a class="pdf-link" href="#" target="_blank" rel="noopener"
-              >▶ Abrir documento</a
+            <a
+              class="pdf-link"
+              href="assets/pdfs/acex-III/Acex-III-Slides-2026.2.pdf"
+              target="_blank"
+              rel="noopener"
+              >▶ Abrir PDF</a
             >
           </article>
           <article class="game-card">
-            <h3>Documento 2</h3>
+            <h3>Plano de Ensino da ACEX III — 2026.2</h3>
             <p>
-              Adicione aqui o segundo documento oficial da ACEX III para
-              organização e consulta.
+              Plano de ensino do componente curricular ACEX III (90 h), sob
+              docência do prof. Camilo Alves Carvalho. Apresenta os objetivos,
+              as habilidades e competências, a metodologia de aulas
+              teórico-práticas em laboratório, a ementa e o conteúdo
+              programático em sete módulos (do game loop ao refinamento visual
+              com sprites), além do sistema de avaliação e da bibliografia.
             </p>
-            <a class="pdf-link" href="#" target="_blank" rel="noopener"
-              >▶ Abrir documento</a
-            >
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="acex3-materiais" class="grid-one section sec-bg">
-      <div class="main-content grid-one-content">
-        <h2>ACEX III — Materiais Didáticos</h2>
-        <p class="grid-description">
-          Materiais complementares para apoiar as aulas da ACEX III.
-        </p>
-        <div class="grid">
-          <article class="game-card material-card">
-            <a class="video-link" href="#" target="_blank" rel="noopener">
-              <div class="thumbnail-preview material-preview">
-                <span>Material 1</span>
-              </div>
-              <h3>Slides da aula</h3>
-            </a>
-            <p>Adicione aqui o PDF final ou o link de download do material.</p>
-          </article>
-
-          <article class="game-card material-card">
-            <a class="video-link" href="#" target="_blank" rel="noopener">
-              <div class="thumbnail-preview material-preview">
-                <span>Material 2</span>
-              </div>
-              <h3>Guia de apoio</h3>
-            </a>
-            <p>Adicione aqui o material didático complementar da ACEX III.</p>
-          </article>
-
-          <article class="game-card material-card">
-            <a class="video-link" href="#" target="_blank" rel="noopener">
-              <div class="thumbnail-preview material-preview">
-                <span>Material 3</span>
-              </div>
-              <h3>Atividades práticas</h3>
-            </a>
-            <p>Adicione aqui os arquivos das atividades e exercícios.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="acex3-videos" class="grid-one section main-bg">
-      <div class="main-content grid-one-content">
-        <h2>ACEX III — Aulas em vídeo</h2>
-        <p class="grid-description">
-          Vídeos-aula da ACEX III que serão publicados no YouTube.
-        </p>
-        <div class="grid">
-          <article class="game-card video-card">
             <a
-              class="video-link"
-              href="https://www.youtube.com/"
+              class="pdf-link"
+              href="assets/pdfs/acex-III/Acex-III-Plano-de-Ensino-2026.2.pdf"
               target="_blank"
               rel="noopener"
+              >▶ Abrir PDF</a
             >
-              <div class="thumbnail-preview">
-                <span>Vídeo 1</span>
-              </div>
-              <h3>Aula 1 — Introdução</h3>
-            </a>
-            <p>Adicione aqui o link real do YouTube e o título da aula.</p>
           </article>
-
-          <article class="game-card video-card">
+          <article class="game-card">
+            <h3>Material Didático da ACEX III</h3>
+            <p>
+              Apostila completa (72 páginas) do curso: introdução ao Pygame e
+              configuração do ambiente, input e movimentação, colisão e
+              inimigos, estados do jogo (vitória e derrota), sprites e elementos
+              gráficos, o passo a passo das 7 fases do jogo e as novas mecânicas
+              integradas.
+            </p>
             <a
-              class="video-link"
-              href="https://www.youtube.com/"
+              class="pdf-link"
+              href="assets/pdfs/acex-III/Acex-III-Material-Didatico.pdf"
               target="_blank"
               rel="noopener"
+              >▶ Abrir PDF</a
             >
-              <div class="thumbnail-preview">
-                <span>Vídeo 2</span>
-              </div>
-              <h3>Aula 2 — Desenvolvimento</h3>
-            </a>
-            <p>Adicione aqui o link real do YouTube e o conteúdo da aula.</p>
           </article>
-
-          <article class="game-card video-card">
+          <article class="game-card">
+            <h3>Fase 7 — Novas Features</h3>
+            <p>
+              Documentação da fase 7, que transforma o protótipo da fase 6 em um
+              jogo completo: pulo variável, pulo na parede e dash suave,
+              capivaras que podem ser purificadas, sistema de vidas com
+              invencibilidade temporária, checkpoints, chave, power-up,
+              plataformas móveis, gemas coletáveis e cronômetro. Inclui os
+              controles, a comparação com a fase 6 e como rodar o código.
+            </p>
             <a
-              class="video-link"
-              href="https://www.youtube.com/"
+              class="pdf-link"
+              href="assets/pdfs/acex-III/Acex-III-Fase-7-Novas-Features.pdf"
               target="_blank"
               rel="noopener"
+              >▶ Abrir PDF</a
             >
-              <div class="thumbnail-preview">
-                <span>Vídeo 3</span>
-              </div>
-              <h3>Aula 3 — Encerramento</h3>
-            </a>
-            <p>Adicione aqui o link real do YouTube e o resumo da aula.</p>
           </article>
         </div>
       </div>
@@ -474,27 +483,287 @@
       <div class="main-content grid-one-content">
         <h2>ACEX III — Fotos</h2>
         <p class="grid-description">
-          Registro fotográfico das atividades da ACEX III.
+          Registro fotográfico da apresentação do Curso Introdutório de
+          Desenvolvimento de Jogos com Python, realizada em novembro de 2026 no
+          laboratório de informática do IFBA, campus Vitória da Conquista.
         </p>
-        <div class="grid gallery-grid">
-          <div class="gallery-img placeholder-gallery">
-            <span>Foto 1 — ACEX III</span>
-          </div>
-          <div class="gallery-img placeholder-gallery">
-            <span>Foto 2 — ACEX III</span>
-          </div>
-          <div class="gallery-img placeholder-gallery">
-            <span>Foto 3 — ACEX III</span>
-          </div>
-          <div class="gallery-img placeholder-gallery">
-            <span>Foto 4 — ACEX III</span>
-          </div>
+        <div class="grid acex3-gallery">
+          <figure class="gallery-item gallery-item--wide">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-III/acex-III-foto-01.jpeg"
+                alt="Abertura do curso: slide de apresentação da ACEX 3 — 2026.2, “Curso Introdutório de Desenvolvimento de Jogos com a Linguagem de Programação Python”, sob orientação do prof. Camilo Alves Carvalho (Vitória da Conquista, novembro de 2026)."
+                width="1600"
+                height="900"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Abertura do curso: slide de apresentação da ACEX 3 — 2026.2,
+              “Curso Introdutório de Desenvolvimento de Jogos com a Linguagem de
+              Programação Python”, sob orientação do prof. Camilo Alves Carvalho
+              (Vitória da Conquista, novembro de 2026).
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-III/acex-III-foto-02.jpeg"
+                alt="Ministrantes da ACEX 3 ao lado do slide de abertura, no início do encontro."
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Ministrantes da ACEX 3 ao lado do slide de abertura, no início do
+              encontro.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-III/acex-III-foto-03.jpeg"
+                alt="Explicação da Fase 5 do jogo, “Câmera: um mundo maior que a tela”, em que a tela passa a deslizar sobre um cenário com imagem de fundo."
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Explicação da Fase 5 do jogo, “Câmera: um mundo maior que a tela”,
+              em que a tela passa a deslizar sobre um cenário com imagem de
+              fundo.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-III/acex-III-foto-04.jpeg"
+                alt="Estudantes no laboratório de informática acompanhando a aula em seus computadores."
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Estudantes no laboratório de informática acompanhando a aula em
+              seus computadores.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-III/acex-III-foto-05.jpeg"
+                alt="Ministrante acompanha de perto uma estudante durante a atividade prática."
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Ministrante acompanha de perto uma estudante durante a atividade
+              prática.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-III/acex-III-foto-06.jpeg"
+                alt="Vista do laboratório durante a parte prática, com os estudantes programando o jogo em Python e Pygame."
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Vista do laboratório durante a parte prática, com os estudantes
+              programando o jogo em Python e Pygame.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-III/acex-III-foto-07.jpeg"
+                alt="Ministrante tira dúvidas de um estudante enquanto ele executa o código."
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Ministrante tira dúvidas de um estudante enquanto ele executa o
+              código.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-III/acex-III-foto-08.jpeg"
+                alt="Estudantes concentradas nas fases do jogo durante a prática no laboratório."
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Estudantes concentradas nas fases do jogo durante a prática no
+              laboratório.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-III/acex-III-foto-09.jpeg"
+                alt="Trabalho em grupo: estudantes testam juntos o código das fases do jogo."
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Trabalho em grupo: estudantes testam juntos o código das fases do
+              jogo.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-III/acex-III-foto-10.jpeg"
+                alt="Mão na massa: estudante edita o código em Python com o jogo rodando na tela."
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Mão na massa: estudante edita o código em Python com o jogo
+              rodando na tela.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-III/acex-III-foto-11.jpeg"
+                alt="Encerramento da aula: “Obrigado pela atenção! Perguntas? Sugestões?”"
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Encerramento da aula: “Obrigado pela atenção! Perguntas?
+              Sugestões?”
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--wide">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-III/acex-III-foto-12.jpeg"
+                alt="Foto oficial da turma com os ministrantes e o orientador ao final do curso."
+                width="1600"
+                height="900"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Foto oficial da turma com os ministrantes e o orientador ao final
+              do curso.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--wide">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-III/acex-III-foto-13.jpeg"
+                alt="Turma, ministrantes e orientador reunidos no laboratório no encerramento."
+                width="1600"
+                height="900"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Turma, ministrantes e orientador reunidos no laboratório no
+              encerramento.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--wide">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-III/acex-III-foto-14.jpeg"
+                alt="Foto da turma com os ministrantes ao fim do encontro."
+                width="1600"
+                height="900"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Foto da turma com os ministrantes ao fim do encontro.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--wide">
+            <div class="gallery-img">
+              <img
+                src="assets/img/acex-III/acex-III-foto-15.jpeg"
+                alt="Registro final da turma do curso introdutório da ACEX 3."
+                width="1600"
+                height="900"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Registro final da turma do curso introdutório da ACEX 3.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO — ACEX III: RELATOS DAS AULAS -->
+    <section id="acex3-relatos" class="grid-one section main-bg">
+      <div class="main-content grid-one-content">
+        <h2>ACEX III — Relatos das aulas</h2>
+        <p class="grid-description">
+          Relatos de ministrantes e participantes sobre os encontros do curso
+          introdutório de desenvolvimento de jogos com Python.
+        </p>
+        <div class="grid grid-stack">
+          <!-- Para cada relato, copie um <article class="game-card relato-card"> e preencha -->
+          <article class="game-card relato-card">
+            <h3>Aula de nivelamento</h3>
+            <p class="relato-meta">Data · Autor(a) · Função na equipe</p>
+            <p>
+              Escreva aqui como foi a aula: o que foi trabalhado, como a turma
+              respondeu e o que a equipe aprendeu com o encontro.
+            </p>
+          </article>
+          <article class="game-card relato-card">
+            <h3>Apresentação do curso — novembro de 2026</h3>
+            <p class="relato-meta">Data · Autor(a) · Função na equipe</p>
+            <p>
+              Escreva aqui o relato da apresentação no laboratório do IFBA, com
+              as fases do Guardião da Mata trabalhadas na prática.
+            </p>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- SEÇÃO 5 — REPOSITORIOS -->
-    <section id="repositorios" class="grid-one section main-bg">
+    <section id="repositorios" class="grid-one section sec-bg">
       <div class="main-content grid-one-content">
         <h2 class="gird-main-heading">Repositórios de Código</h2>
         <p class="grid-description">
@@ -552,7 +821,7 @@
           </article>
         </div>
 
-        <h3 style="margin-top: 5rem;">Tecnologias Utilizadas</h3>
+        <h3 style="margin-top: 5rem">Tecnologias Utilizadas</h3>
         <div class="grid grid-stack">
           <article class="game-card">
             <h3>Python + Pygame (ACEX I e ACEX III)</h3>
@@ -561,7 +830,8 @@
               Pygame (baseada em SDL) para desenvolvimento de jogos 2D. Permite
               trabalhar diretamente fundamentos de programação estruturada e
               orientada a objetos, controle de framerate, manipulação de
-              superfícies, sprites e detecção de colisões sem abstrações ocultas.
+              superfícies, sprites e detecção de colisões sem abstrações
+              ocultas.
             </p>
           </article>
 
@@ -571,8 +841,8 @@
               Motor de desenvolvimento voltado para jogos 2D que integra editor
               visual de cenários (rooms), gerenciamento de sprites e programação
               baseada em eventos e scripts (GML), acelerando a prototipação de
-              mecânicas e a transição dos estudantes para fluxos profissionais de
-              produção de jogos.
+              mecânicas e a transição dos estudantes para fluxos profissionais
+              de produção de jogos.
             </p>
           </article>
         </div>
@@ -580,6 +850,14 @@
     </section>
 
     <footer id="footer" class="footer">
+      <img
+        class="footer-mascote"
+        src="assets/img/acex-III/identidade_visual_coruja/coruja_transparente/coruja-sem_fundo-200x200.png"
+        alt="Coruja, mascote do curso de Sistemas de Informação do IFBA"
+        width="120"
+        height="120"
+        loading="lazy"
+      />
       <p>
         <a rel="nofollow" href="#home"
           >Desenvolvido com <span class="heart">♥</span> em IFBA - BSI</a
