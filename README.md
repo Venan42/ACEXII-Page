@@ -90,4 +90,4 @@ Também é possível abrir o `index.html` direto no navegador, mas as miniaturas
 
 ## Equipe do site
 
-Vinícius e Helen, da equipe de Multimeios.
+Vinícius, Helen e André, da equipe de Multimeios.
