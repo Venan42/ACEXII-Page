@@ -5,11 +5,18 @@ function closeMenu() {
   }
 }
 
-document.querySelectorAll(".menu a, .menu summary, .menu li, .menu details").forEach((element) => {
-  element.addEventListener("click", () => {
-    setTimeout(closeMenu, 0);
+const menu = document.querySelector(".menu");
+
+if (menu) {
+  menu.addEventListener("click", (event) => {
+    // Só fecha o menu quando o clique for em um link de navegação.
+    // Cliques em <summary>/<details> (abrir/fechar submenu) não devem fechar o menu.
+    const link = event.target.closest("a");
+    if (link) {
+      setTimeout(closeMenu, 0);
+    }
   });
-});
+}
 
 const pdfjsLib = window.pdfjsLib;
 
