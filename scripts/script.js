@@ -169,3 +169,35 @@ if (increaseFontButton && decreaseFontButton && resetFontButton) {
 }
 
 applyFontSize();
+
+const contrastButton = document.getElementById("contrast-toggle");
+let highContrastEnabled =
+  readAccessibilityPreference("high-contrast") === "true";
+
+function applyHighContrast(announce = false) {
+  root.classList.toggle("high-contrast", highContrastEnabled);
+
+  if (contrastButton) {
+    contrastButton.setAttribute("aria-pressed", String(highContrastEnabled));
+    contrastButton.title = highContrastEnabled
+      ? "Desativar alto contraste"
+      : "Ativar alto contraste";
+  }
+
+  saveAccessibilityPreference("high-contrast", highContrastEnabled);
+
+  if (announce) {
+    announceAccessibilityChange(
+      `Alto contraste ${highContrastEnabled ? "ativado" : "desativado"}.`,
+    );
+  }
+}
+
+if (contrastButton) {
+  contrastButton.addEventListener("click", () => {
+    highContrastEnabled = !highContrastEnabled;
+    applyHighContrast(true);
+  });
+}
+
+applyHighContrast();

@@ -971,6 +971,59 @@ table caption {
     right: 9rem;
 }
 
+html.high-contrast {
+    --primary-color: #000000;
+    --secondary-color: #ffff00;
+    --dark-color: #000000;
+    --dark-green: #000000;
+    --light-color: #ffffff;
+}
+
+html.high-contrast .main-bg,
+html.high-contrast .sec-bg {
+    background-image: none;
+}
+
+html.high-contrast .section:not(:last-of-type),
+html.high-contrast .menu,
+html.high-contrast .footer {
+    border-color: #ffffff;
+}
+
+html.high-contrast .grid h3::before,
+html.high-contrast .heart,
+html.high-contrast .footer a {
+    color: #ffff00;
+}
+
+html.high-contrast .pdf-link,
+html.high-contrast .form-group button,
+html.high-contrast .back-to-top,
+html.high-contrast .close-menu-label::after,
+html.high-contrast .close-menu:checked ~ .close-menu-label::after {
+    background: #000000;
+    color: #ffff00;
+    border-color: #ffff00;
+    box-shadow: none;
+}
+
+html.high-contrast .accessibility-panel {
+    background: #000000;
+    border-color: #ffffff;
+}
+
+html.high-contrast .accessibility-toggle {
+    background: #000000;
+    color: #ffff00;
+    border-color: #ffff00;
+}
+
+html.high-contrast .accessibility-button:hover,
+html.high-contrast .accessibility-button[aria-pressed="true"] {
+    background: #ffff00;
+    color: #000000;
+}
+
 @media (max-width: 30rem) {
     .accessibility-controls {
         right: 1rem;
