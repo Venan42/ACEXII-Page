@@ -873,5 +873,72 @@
     </footer>
 
     <a class="back-to-top" href="#" aria-label="Voltar ao topo">▲</a>
+
+    <div class="accessibility-controls">
+      <button
+        class="accessibility-toggle"
+        id="accessibility-toggle"
+        type="button"
+        aria-label="Abrir opções de acessibilidade"
+        aria-controls="accessibility-panel"
+        aria-expanded="false"
+        title="Opções de acessibilidade"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="4" r="2.25" fill="currentColor" />
+          <path
+            d="M4 8.5h16M12 8.5v6m0 0-5 7m5-7 5 7"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </button>
+
+      <div
+        class="accessibility-panel"
+        id="accessibility-panel"
+        role="group"
+        aria-label="Opções de acessibilidade"
+        hidden
+      >
+        <button
+          class="accessibility-button"
+          id="increase-font"
+          type="button"
+          aria-label="Aumentar fonte"
+          title="Aumentar fonte"
+        >
+          A+
+        </button>
+        <button
+          class="accessibility-button"
+          id="decrease-font"
+          type="button"
+          aria-label="Diminuir fonte"
+          title="Diminuir fonte"
+        >
+          A-
+        </button>
+        <button
+          class="accessibility-button"
+          id="reset-font"
+          type="button"
+          aria-label="Restaurar tamanho padrão da fonte"
+          title="Restaurar tamanho padrão da fonte"
+        >
+          A
+        </button>
+      </div>
+
+      <p
+        class="visually-hidden"
+        id="accessibility-status"
+        role="status"
+        aria-live="polite"
+      ></p>
+    </div>
   </body>
 </html>

@@ -49,3 +49,123 @@ if (pdfjsLib) {
     }
   });
 }
+
+function readAccessibilityPreference(key) {
+  try {
+    return window.localStorage.getItem(`acex-accessibility-${key}`);
+  } catch {
+    return null;
+  }
+}
+
+function saveAccessibilityPreference(key, value) {
+  try {
+    window.localStorage.setItem(`acex-accessibility-${key}`, String(value));
+  } catch {
+    return;
+  }
+}
+
+const accessibilityControls = document.querySelector(".accessibility-controls");
+const accessibilityToggle = document.getElementById("accessibility-toggle");
+const accessibilityPanel = document.getElementById("accessibility-panel");
+const accessibilityStatus = document.getElementById("accessibility-status");
+
+function announceAccessibilityChange(message) {
+  if (accessibilityStatus) {
+    accessibilityStatus.textContent = message;
+  }
+}
+
+function setAccessibilityPanel(open) {
+  if (!accessibilityToggle || !accessibilityPanel) return;
+
+  accessibilityPanel.hidden = !open;
+  accessibilityToggle.setAttribute("aria-expanded", String(open));
+  accessibilityToggle.setAttribute(
+    "aria-label",
+    open
+      ? "Fechar opções de acessibilidade"
+      : "Abrir opções de acessibilidade",
+  );
+}
+
+if (accessibilityControls && accessibilityToggle && accessibilityPanel) {
+  accessibilityToggle.addEventListener("click", () => {
+    const open = accessibilityToggle.getAttribute("aria-expanded") !== "true";
+    setAccessibilityPanel(open);
+  });
+
+  document.addEventListener("click", (event) => {
+    if (
+      !accessibilityPanel.hidden &&
+      !accessibilityControls.contains(event.target)
+    ) {
+      setAccessibilityPanel(false);
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !accessibilityPanel.hidden) {
+      setAccessibilityPanel(false);
+      accessibilityToggle.focus();
+    }
+  });
+}
+
+const root = document.documentElement;
+const increaseFontButton = document.getElementById("increase-font");
+const decreaseFontButton = document.getElementById("decrease-font");
+const resetFontButton = document.getElementById("reset-font");
+const defaultRootFontSize =
+  Number.parseFloat(window.getComputedStyle(root).fontSize) || 16;
+const minimumFontStep = -2;
+const maximumFontStep = 4;
+const savedFontStep = Number(readAccessibilityPreference("font-step"));
+let fontStep = Number.isFinite(savedFontStep)
+  ? Math.min(
+      maximumFontStep,
+      Math.max(minimumFontStep, Math.round(savedFontStep)),
+    )
+  : 0;
+
+function applyFontSize(announce = false) {
+  if (fontStep === 0) {
+    root.style.removeProperty("font-size");
+  } else {
+    root.style.fontSize = `${defaultRootFontSize * (1 + fontStep / 10)}px`;
+  }
+
+  if (increaseFontButton && decreaseFontButton && resetFontButton) {
+    increaseFontButton.disabled = fontStep >= maximumFontStep;
+    decreaseFontButton.disabled = fontStep <= minimumFontStep;
+    resetFontButton.disabled = fontStep === 0;
+  }
+
+  saveAccessibilityPreference("font-step", fontStep);
+
+  if (announce) {
+    announceAccessibilityChange(
+      `Tamanho da fonte: ${100 + fontStep * 10} por cento.`,
+    );
+  }
+}
+
+if (increaseFontButton && decreaseFontButton && resetFontButton) {
+  increaseFontButton.addEventListener("click", () => {
+    fontStep = Math.min(maximumFontStep, fontStep + 1);
+    applyFontSize(true);
+  });
+
+  decreaseFontButton.addEventListener("click", () => {
+    fontStep = Math.max(minimumFontStep, fontStep - 1);
+    applyFontSize(true);
+  });
+
+  resetFontButton.addEventListener("click", () => {
+    fontStep = 0;
+    applyFontSize(true);
+  });
+}
+
+applyFontSize();

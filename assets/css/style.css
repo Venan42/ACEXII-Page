@@ -857,3 +857,127 @@ table caption {
         padding-left: 4rem;
     }
 }
+
+/* Barra de acessibilidade */
+.accessibility-controls {
+    position: fixed;
+    right: 2rem;
+    bottom: 2rem;
+    z-index: 200;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 1rem;
+}
+
+.accessibility-toggle {
+    order: 2;
+}
+
+.accessibility-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    max-height: calc(100vh - 10rem);
+    padding: 1.2rem 0.9rem;
+    overflow-y: auto;
+    background: var(--dark-color);
+    border: 2px solid var(--primary-color);
+    border-radius: 4rem;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+}
+
+.accessibility-panel[hidden] {
+    display: none;
+}
+
+.accessibility-button,
+.accessibility-toggle {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    padding: 0;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+}
+
+.accessibility-button {
+    width: 4.4rem;
+    height: 4.4rem;
+    background: transparent;
+    border: 0;
+    border-radius: 50%;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.accessibility-button svg {
+    width: 2.6rem;
+    height: 2.6rem;
+}
+
+.accessibility-button:hover {
+    background: var(--dark-green);
+}
+
+.accessibility-button[aria-pressed="true"] {
+    background: var(--primary-color);
+    color: var(--light-color);
+}
+
+.accessibility-button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.accessibility-toggle {
+    width: 6rem;
+    height: 6rem;
+    background: var(--primary-color);
+    color: var(--light-color);
+    border: 3px solid var(--light-color);
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.accessibility-toggle:hover {
+    background: var(--secondary-color);
+}
+
+.accessibility-toggle svg {
+    width: 3.6rem;
+    height: 3.6rem;
+}
+
+.accessibility-controls button:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 3px;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.back-to-top {
+    right: 9rem;
+}
+
+@media (max-width: 30rem) {
+    .accessibility-controls {
+        right: 1rem;
+        bottom: 1rem;
+    }
+
+    .back-to-top {
+        right: 8rem;
+    }
+}
