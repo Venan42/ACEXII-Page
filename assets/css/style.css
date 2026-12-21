@@ -1024,6 +1024,11 @@ html.high-contrast .accessibility-button[aria-pressed="true"] {
     color: #000000;
 }
 
+html.grayscale-images img,
+html.grayscale-images .pdf-thumbnail {
+    filter: grayscale(1);
+}
+
 @media (max-width: 30rem) {
     .accessibility-controls {
         right: 1rem;

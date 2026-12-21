@@ -201,3 +201,36 @@ if (contrastButton) {
 }
 
 applyHighContrast();
+
+const grayscaleButton = document.getElementById("grayscale-toggle");
+let grayscaleEnabled = readAccessibilityPreference("grayscale") === "true";
+
+function applyGrayscale(announce = false) {
+  root.classList.toggle("grayscale-images", grayscaleEnabled);
+
+  if (grayscaleButton) {
+    grayscaleButton.setAttribute("aria-pressed", String(grayscaleEnabled));
+    grayscaleButton.title = grayscaleEnabled
+      ? "Restaurar cores das imagens"
+      : "Ativar imagens em preto e branco";
+  }
+
+  saveAccessibilityPreference("grayscale", grayscaleEnabled);
+
+  if (announce) {
+    announceAccessibilityChange(
+      `Imagens em preto e branco ${
+        grayscaleEnabled ? "ativadas" : "desativadas"
+      }.`,
+    );
+  }
+}
+
+if (grayscaleButton) {
+  grayscaleButton.addEventListener("click", () => {
+    grayscaleEnabled = !grayscaleEnabled;
+    applyGrayscale(true);
+  });
+}
+
+applyGrayscale();
