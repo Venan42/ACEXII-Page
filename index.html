@@ -396,7 +396,7 @@
       </div>
     </section>
 
-    <!-- SEÇÃO 4B — ACEX III: DOCUMENTOS -->
+    <!-- SEÇÃO 5 — ACEX III: DOCUMENTOS -->
     <section id="acex3-documentos" class="grid-one section main-bg">
       <div class="main-content grid-one-content">
         <h2 class="gird-main-heading">ACEX III — Documentos</h2>
@@ -479,6 +479,7 @@
       </div>
     </section>
 
+    <!-- SEÇÃO 6 — ACEX III: FOTOS -->
     <section id="acex3-fotos" class="grid-one section sec-bg">
       <div class="main-content grid-one-content">
         <h2>ACEX III — Fotos</h2>
@@ -732,37 +733,43 @@
       </div>
     </section>
 
-    <!-- SEÇÃO — ACEX III: RELATOS DAS AULAS -->
+    <!-- SEÇÃO 7 — ACEX III: RELATOS -->
     <section id="acex3-relatos" class="grid-one section main-bg">
       <div class="main-content grid-one-content">
-        <h2>ACEX III — Relatos das aulas</h2>
-        <p class="grid-description">
-          Relatos de ministrantes e participantes sobre os encontros do curso
-          introdutório de desenvolvimento de jogos com Python.
-        </p>
+        <h2>ACEX III — Relatos</h2>
+        <p class="grid-description">Relatos de integrantes da ACEX III.</p>
         <div class="grid grid-stack">
-          <!-- Para cada relato, copie um <article class="game-card relato-card"> e preencha -->
           <article class="game-card relato-card">
-            <h3>Aula de nivelamento</h3>
-            <p class="relato-meta">Data · Autor(a) · Função na equipe</p>
+            <h3>Relato</h3>
+            <p class="relato-meta">Vinícius · Multimeios</p>
             <p>
-              Escreva aqui como foi a aula: o que foi trabalhado, como a turma
-              respondeu e o que a equipe aprendeu com o encontro.
+              Trabalhei no desenvolvimento do site para disponibilizar os
+              materiais produzidos durante as três edições da ACEX. Nesse
+              processo, desenvolvi habilidades de organização de tarefas e
+              comunicação durante as reuniões semanais com o coordenador da
+              disciplina.
+            </p>
+            <p>
+              Olhando para trás, eu trabalharia com mais antecedência nas minhas
+              tarefas, pois acabava acumulando pendências da faculdade e
+              precisava trabalhar no site com um curto prazo.
             </p>
           </article>
           <article class="game-card relato-card">
-            <h3>Apresentação do curso — novembro de 2026</h3>
-            <p class="relato-meta">Data · Autor(a) · Função na equipe</p>
+            <h3>Relato</h3>
+            <p class="relato-meta">Helen · Multimeios</p>
             <p>
-              Escreva aqui o relato da apresentação no laboratório do IFBA, com
-              as fases do Guardião da Mata trabalhadas na prática.
+              Participei do desenvolvimento do site para reunir toda a
+              documentação e os demais registros das ACEX I, II e III. Durante
+              todo esse processo, aprendi muito sobre como organizar e
+              administrar o site de um projeto.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- SEÇÃO 5 — REPOSITORIOS -->
+    <!-- SEÇÃO 8 — REPOSITÓRIOS -->
     <section id="repositorios" class="grid-one section sec-bg">
       <div class="main-content grid-one-content">
         <h2 class="gird-main-heading">Repositórios de Código</h2>
@@ -865,6 +872,123 @@
       </p>
     </footer>
 
-    <a class="back-to-top" href="#">▲</a>
+    <a class="back-to-top" href="#" aria-label="Voltar ao topo">▲</a>
+
+    <div class="accessibility-controls">
+      <button
+        class="accessibility-toggle"
+        id="accessibility-toggle"
+        type="button"
+        aria-label="Abrir opções de acessibilidade"
+        aria-controls="accessibility-panel"
+        aria-expanded="false"
+        title="Opções de acessibilidade"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="4" r="2.25" fill="currentColor" />
+          <path
+            d="M4 8.5h16M12 8.5v6m0 0-5 7m5-7 5 7"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </button>
+
+      <div
+        class="accessibility-panel"
+        id="accessibility-panel"
+        role="group"
+        aria-label="Opções de acessibilidade"
+        hidden
+      >
+        <button
+          class="accessibility-button"
+          id="increase-font"
+          type="button"
+          aria-label="Aumentar fonte"
+          title="Aumentar fonte"
+        >
+          A+
+        </button>
+        <button
+          class="accessibility-button"
+          id="decrease-font"
+          type="button"
+          aria-label="Diminuir fonte"
+          title="Diminuir fonte"
+        >
+          A-
+        </button>
+        <button
+          class="accessibility-button"
+          id="reset-font"
+          type="button"
+          aria-label="Restaurar tamanho padrão da fonte"
+          title="Restaurar tamanho padrão da fonte"
+        >
+          A
+        </button>
+        <button
+          class="accessibility-button"
+          id="contrast-toggle"
+          type="button"
+          aria-label="Alto contraste"
+          aria-pressed="false"
+          title="Ativar alto contraste"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle
+              cx="12"
+              cy="12"
+              r="9"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+            <path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor" />
+          </svg>
+        </button>
+        <button
+          class="accessibility-button"
+          id="grayscale-toggle"
+          type="button"
+          aria-label="Imagens em preto e branco"
+          aria-pressed="false"
+          title="Ativar imagens em preto e branco"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect
+              x="3"
+              y="3"
+              width="18"
+              height="18"
+              rx="1"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+            <circle cx="8" cy="8" r="1.5" fill="currentColor" />
+            <path
+              d="m5 18 5-6 3 3 3-4 3 5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <p
+        class="visually-hidden"
+        id="accessibility-status"
+        role="status"
+        aria-live="polite"
+      ></p>
+    </div>
   </body>
 </html>
